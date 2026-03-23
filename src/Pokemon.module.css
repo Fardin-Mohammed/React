@@ -1,0 +1,51 @@
+.pokemon{
+  border:solid lightslategray 0.1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction:column;
+  background:white;
+  height: 500px;
+  border-radius: 15px;
+}
+.container {
+    display: flex;
+    border: 2px solid #D34217; /* De rode randen uit het voorbeeld */
+    align-items: center;
+    font-family: Arial, sans-serif;
+    max-width: fit-content;
+}
+
+.cell {
+    padding: 20px;
+    border-right: 2px solid #D34217;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 100px;
+}
+
+.name {
+    color: #483D8B; /* De paarse kleur van de naam */
+}
+
+.typeCell {
+    padding: 20px 40px;
+    border-right: 2px solid #D34217;
+    font-size: 2rem;
+    color: white;
+    min-width: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.typeCell:last-child {
+    border-right: none;
+}
+
+.image {
+    width: 150px;
+    height: auto;
+}

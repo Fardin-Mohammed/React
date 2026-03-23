@@ -1,0 +1,10 @@
+.h1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.empty_space{
+  height:15rem;
+  width:100%;
+}

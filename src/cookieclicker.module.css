@@ -1,0 +1,29 @@
+
+
+.cookieClicker{
+  border:solid lightslategray 0.1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction:column;
+  background:white;
+  height: 500px;
+  border-radius: 15px;
+}
+
+.cookie{
+    width: 200px;
+    height: 200px;
+    cursor:pointer;
+    transition: transform 0.1s ease-in-out;
+    border:none;
+}
+
+.cookie, img{
+  width:200px;
+  background:none;
+}
+
+.cookie:active {
+  transform: scale(1.1);
+}

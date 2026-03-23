@@ -1,0 +1,40 @@
+.top10 {
+  border: solid lightslategray 0.1rem;
+  background: white;
+  min-height: 40rem; 
+  width: 90%;
+  max-width: 600px;
+  margin: 2rem auto;
+  border-radius: 15px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.top10 h1 {
+  margin-bottom: 2rem;
+  font-family: sans-serif;
+  color: #333;
+}
+
+.auto__list {
+  width: 100%;
+  max-width: 400px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.auto__list li {
+  background: #f9f9f9;
+  margin-bottom: 0.8rem;
+  padding: 1rem;
+  border-radius: 8px;
+  display: flex;
+  gap: 15px;
+  transition: transform 0.2s;
+  border: 1px solid #eee;
+}
+

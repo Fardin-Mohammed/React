@@ -1,0 +1,8 @@
+.aapImage{
+    width:1050px;
+    cursor:pointer;
+}
+
+.aapImage:active{
+    width:2050px;
+}

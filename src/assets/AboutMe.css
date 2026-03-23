@@ -1,0 +1,36 @@
+
+
+.AboutMe__article{
+    background:white;
+    width:100rem;
+    height:50rem;
+    font-size: 1.5rem;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1.5rem;
+    border:solid lightslategrey 0.1rem;
+}
+
+.AboutMe__article--left{
+    display: flex;
+    width:40rem;
+}
+
+.AboutMe__article--left--img{
+    width:37.5rem;
+    border-radius: 1.5rem;
+}
+
+.AboutMe__article--right{
+ display: flex;
+ width:60rem;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+ gap:5rem;
+}
+
+.AboutMe__article--p{
+    font-size:2.5rem;
+}
